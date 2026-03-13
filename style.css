@@ -1,0 +1,65 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: rgb(127, 180, 255);
+}
+.topnav {
+    overflow: hidden;
+    font-size: 20px;
+    background-color: rgb(129, 167, 243);
+}
+.topnav a {
+    float: left;
+    text-align: center;
+    padding: 6px 11px;
+    font-size: 20px;
+}
+.topnav a:hover {
+    background-color: rgb(109, 141, 205);
+    color: rgb(139, 178, 255);
+}
+.topnav a.active {
+    background-color: rgb(111, 163, 201);
+}
+.h2 {
+    text-align: center;
+}
+.footer {
+    position: fixed;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    background-color: rgb(41, 88, 197);
+    color: white;
+    text-align: center;
+}
+.pimg1 {
+    position: relative;
+    opacity: 0.70;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+.pimg1 {
+    background-image: url(bg.png);
+    min-height: 650px;
+}
+.ptext {
+    position: absolute;
+    top: 45%;
+    width: 100%;
+    text-align: center;
+    color: #7bc6bb;
+    font-size: 27px;
+    letter-spacing: 8px;
+}
+.ptext .border {
+    background-color: #111;
+    color: #fff;
+    padding: 20px;
+}
+.ptext .border-trans {
+    background-color: transparent;
+    text-align: center;
+}

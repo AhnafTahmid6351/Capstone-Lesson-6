@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+    <head></head>
+    <body>
+        <section>
+            <img class="slides" src="burger.jpg" alt="burger" height="500px">
+            <img class="slides" src="smash.jpg" alt="smash burger" height="500px">
+            <img class="slides" src="fries.jpg" alt="fries" height="500px">
+            <img class="slides" src="wedges.jpg" alt="wedges" height="500px">
+        </section>
+         <script>
+            var index = 0;
+            carousel();
+            function carousel() {
+                var i;
+                var x = document.getElementsByClassName("slides");
+                for (i = 0; i < x.length; i++) {
+                    x[i].style.display = "none";
+                }
+                index++;
+                if (index > x.length) {index = 1}
+                x[index-1].style.display = "block";
+                setTimeout(carousel, 3000);
+            }
+        </script>
+    </body>
+</html>
